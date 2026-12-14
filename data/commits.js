@@ -419,6 +419,9 @@ export const COMMITS = {
   "crispy-shallots": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Indonesian cold-start fried shallot rings in oil", type: "initial" },
   ],
+  "crispy-tofu-yu-choy-garlic-sauce": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: crispy cornstarch tofu with yu choy and garlic sauce", type: "initial" },
+  ],
   "croissant": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: 27-layer laminated butter croissant with full lamination guide", type: "initial" },
   ],
@@ -957,6 +960,9 @@ export const COMMITS = {
   "maple-bourbon-glaze": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: reduced maple syrup and bourbon glaze with Dijon and soy", type: "initial" },
   ],
+  "maple-oat-scones": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: maple oat scones", type: "initial" },
+  ],
   "mapo-tofu": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Sichuan doubanjiang mapo tofu with ground pork and Sichuan peppercorn", type: "initial" },
   ],
@@ -1490,6 +1496,9 @@ export const COMMITS = {
   ],
   "sinigang-na-hipon": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: tamarind-soured shrimp broth with kangkong, daikon, and eggplant", type: "initial" },
+  ],
+  "slow-cooker-chicken-tinga": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker chicken tinga", type: "initial" },
   ],
   "slow-roasted-pork-belly": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Cantonese five-spice pork belly with hoisin lacquer and crackling skin", type: "initial" },
