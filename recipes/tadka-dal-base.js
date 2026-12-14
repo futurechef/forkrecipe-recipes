@@ -1,0 +1,107 @@
+export default {
+  repoId: "master_indian_tadka_dal_001",
+  parentRepoId: null,
+  slug: "tadka-dal-base",
+  author: "ForkRecipe Kitchen",
+  title: "Tadka Dal Base",
+  description: "North India's most essential comfort — red lentils cooked to a silky, turmeric-gold porridge, then jolted awake by a sizzling ladle of ghee bloomed with cumin, mustard seeds, dried chili, and caramelized alliums. The two are combined at the table, the tadka hissing as it meets the dal.",
+  cuisine: "Indian",
+  culture: "North Indian",
+  category: "grains",
+  tags: ["grains", "indian", "dal", "lentil", "vegan", "gluten-free", "tadka", "protein"],
+  difficulty: 2,
+  activeTime: "35 min",
+  totalTime: "55 min",
+  ratioSystem: "ratio",
+  stars: 0,
+  forks: 0,
+  contributors: 1,
+  license: "CC-BY-SA",
+  createdAt: "2026-06-29",
+  updatedAt: "2026-06-29",
+  flavorRadar: { sweet: 1, salty: 2, sour: 1, bitter: 1, umami: 3, heat: 2 },
+  ingredients: [
+    // Dal base
+    { ingId: "ing_01", role: "Protein",   name: "Red lentils (masoor dal), rinsed",  ratioValue: 1,   defaultUnit: "cup",  substitutions: ["split yellow moong dal", "toor dal (longer cook)"] },
+    { ingId: "ing_02", role: "Liquid",    name: "Water",                              ratioValue: 3,   defaultUnit: "cups", substitutions: [] },
+    { ingId: "ing_03", role: "Spice",     name: "Ground turmeric",                   ratioValue: 0.5, defaultUnit: "tsp",  substitutions: [] },
+    { ingId: "ing_04", role: "Seasoning", name: "Salt",                              ratioValue: 1,   defaultUnit: "tsp",  substitutions: [] },
+    // Masala base
+    { ingId: "ing_05", role: "Fat",       name: "Neutral oil or ghee (for masala)",  ratioValue: 2,   defaultUnit: "tbsp", substitutions: [] },
+    { ingId: "ing_06", role: "Allium",    name: "Onion, finely diced",               ratioValue: 1,   defaultUnit: "medium", substitutions: ["shallots"] },
+    { ingId: "ing_07", role: "Allium",    name: "Garlic cloves, minced",             ratioValue: 4,   defaultUnit: "cloves", substitutions: [] },
+    { ingId: "ing_08", role: "Aromatic",  name: "Fresh ginger, grated",              ratioValue: 1,   defaultUnit: "inch",  substitutions: [] },
+    { ingId: "ing_09", role: "Structure", name: "Ripe tomatoes, roughly chopped",    ratioValue: 2,   defaultUnit: "medium", substitutions: ["400 g canned whole tomatoes"] },
+    { ingId: "ing_10", role: "Spice",     name: "Coriander powder",                  ratioValue: 1,   defaultUnit: "tsp",  substitutions: [] },
+    { ingId: "ing_11", role: "Spice",     name: "Garam masala",                      ratioValue: 0.5, defaultUnit: "tsp",  substitutions: [] },
+    // Tadka
+    { ingId: "ing_12", role: "Fat",       name: "Ghee (for tadka)",                  ratioValue: 3,   defaultUnit: "tbsp", substitutions: ["coconut oil for vegan"] },
+    { ingId: "ing_13", role: "Aromatic",  name: "Cumin seeds",                       ratioValue: 1,   defaultUnit: "tsp",  substitutions: [] },
+    { ingId: "ing_14", role: "Aromatic",  name: "Mustard seeds",                     ratioValue: 0.5, defaultUnit: "tsp",  substitutions: [] },
+    { ingId: "ing_15", role: "Heat",      name: "Dried red chili (whole)",           ratioValue: 2,   defaultUnit: "pods", substitutions: ["pinch of chili flakes"] },
+    // Finish
+    { ingId: "ing_16", role: "Herb",      name: "Fresh cilantro leaves, chopped",    ratioValue: 0.25, defaultUnit: "cup", substitutions: [] },
+  ],
+  processNodes: [
+    {
+      nodeId: "step_1", action: "Simmer",
+      inputs: ["ing_01", "ing_02", "ing_03", "ing_04"],
+      outputState: "cooked_dal",
+      instructions: "Rinse the lentils in several changes of cold water until the water runs nearly clear — this removes surface starch and prevents foaming. Place them in a heavy saucepan with the water and turmeric. Bring to a full boil over high heat, skimming off any grey foam that rises in the first two minutes. Reduce heat to a steady simmer, partially cover, and cook for 20–25 minutes, stirring occasionally and scraping the bottom to prevent sticking. The dal is done when every lentil has dissolved into the liquid and the whole pot is a smooth, porridge-like mass. Add half the salt, stir, taste, and adjust. If it is too thick, add a splash of hot water; it should have the consistency of a loose cream soup. Keep warm on the lowest flame while you build the masala.",
+      visualCue: {
+        primaryTarget: "Opaque, homogeneous turmeric-gold porridge. No whole lentils remaining — every grain has dissolved into a creamy, velvety mass that coats the back of a spoon in a thick, even layer.",
+        spectrum: [
+          { state: "Underdone", description: "Individual lentil shapes are still visible, and the pot looks like a thin, grainy soup with pale, undercooked lentils that resist pressing against the pot side.", action: "Continue simmering with the lid slightly ajar, stirring every few minutes. Red lentils cook quickly but need the full time — add a splash of hot water if the pot is drying out." },
+          { state: "Perfect",   description: "Smooth, creamy, and deeply gold — no lentil shapes remain and the surface has a gentle, rolling bubble. A spoon dragged through the pot leaves a channel that slowly fills in.", action: "Season with salt, adjust consistency with water, and keep on the lowest flame while you make the masala." },
+          { state: "Overdone",  description: "Dal has gone gluey and very thick, sticking heavily to the bottom and burning into dark patches. The smell shifts from clean and earthy to scorched.", action: "Add hot water immediately and stir vigorously to lift any stuck bits. Reduce heat further and place a heat diffuser under the pot if available." },
+        ],
+      },
+      feelCue: "Drag a spoon across the surface of the pot — the channel should fill back in slowly, like warm mud. If it fills instantly it is too thin; if it stays open and dry it has gone too thick and needs water.",
+    },
+    {
+      nodeId: "step_2", action: "Sauté",
+      inputs: ["ing_05", "ing_06", "ing_07", "ing_08", "ing_09", "ing_10", "ing_11"],
+      outputState: "tomato_masala",
+      instructions: "In a separate heavy pan or kadai, heat the oil or ghee over medium-high heat. Add the diced onion and a pinch of salt and cook, stirring frequently, for 10–12 minutes until the onion is a deep amber-gold — not just softened, but genuinely caramelized at the edges. Add the garlic and ginger and cook another 2 minutes until fragrant and the raw edge is gone. Add the chopped tomatoes, coriander powder, and the remaining salt. Cook over medium heat, stirring and pressing the tomatoes with the back of the spoon, for 8–10 minutes until the tomatoes have fully collapsed, the oil is visibly separating from the masala at the edges (the bhunao is complete), and the whole thing looks like a jammy, brick-red paste rather than a watery sauce. Add the garam masala in the final 30 seconds and stir through just once.",
+      visualCue: {
+        primaryTarget: "A thick, jammy, rust-red masala paste with oil clearly separated and pooling at the edges and surface. The onion is invisible, fully incorporated. The mixture smells intensely of sweet tomato, toasted spice, and caramelized allium.",
+        spectrum: [
+          { state: "Underdone", description: "The tomatoes are still chunky and the mixture is watery — oil has not separated. It looks like a rough, pale-red stew rather than a paste. The onions may still be visible as distinct pieces.", action: "Keep cooking over medium heat, pressing and stirring. The water must evaporate fully before the oil separates — this is the critical bhunao stage that builds depth." },
+          { state: "Perfect",   description: "Dark, jammy, and concentrated. Oil pools visibly around the edges of the pan. The masala pulls away from the pan as a single mass when stirred. It holds its shape on a spoon.", action: "Add garam masala, stir once, and immediately fold into the waiting dal." },
+          { state: "Overdone",  description: "The masala is darkening toward black at the edges, smelling bitter and scorched. The oil has been re-absorbed and the mixture is dry and sticking hard to the pan.", action: "Add 3–4 tablespoons of water immediately and scrape the pan. Lower the heat. The slightly bitter note will be tempered by the dal's volume — it is recoverable unless truly burnt." },
+        ],
+      },
+      feelCue: "Drag a wooden spoon through the masala — it should move like soft clay, leaving a clean track that does not flood with liquid. If liquid rushes back in, the water has not cooked off yet.",
+    },
+    {
+      nodeId: "step_3", action: "Simmer",
+      inputs: ["cooked_dal", "tomato_masala"],
+      outputState: "combined_dal",
+      instructions: "Fold the tomato masala into the cooked dal, stirring until the two are fully integrated and the color shifts from golden to a warm, burnt-orange. Simmer together over medium-low heat for 5–8 minutes — this marriage of dal and masala is essential; do not skip it. The flavors need time to unify, and the dal will thicken slightly as the masala starch resolves into the liquid. Taste and adjust salt. The dal should be creamy, savory, and gently spiced. Pour into a serving bowl now if serving immediately, or hold it warm.",
+      visualCue: {
+        primaryTarget: "A unified, deep-orange, creamy dal with a glossy surface. The color is even throughout — no streaks of golden dal or darker masala. Surface bubbles lazily with a gentle simmer.",
+        spectrum: [
+          { state: "Underdone", description: "Visible streaks where the masala and dal haven't integrated. The flavor tastes of two separate things — raw tomato-sharpness from the masala and plain lentil underneath.", action: "Stir more thoroughly and simmer for another 3–4 minutes to let the flavors marry." },
+          { state: "Perfect",   description: "Seamless, unified color and flavor — rich, savory, gently spiced, and creamy. A gentle simmer rolls through the surface. It coats a spoon beautifully.", action: "Prepare the tadka immediately so it lands on the hot dal." },
+          { state: "Overdone",  description: "The dal has thickened to an almost solid paste from too long on the heat. The surface is dry and sticky.", action: "Stir in hot water, a splash at a time, until it returns to a loose, spoonable consistency." },
+        ],
+      },
+      feelCue: "The combined dal should pour from the pan in a thick, slow ribbon — thick enough to coat a spoon completely but loose enough to flow under its own weight. If you have to scrape it, add water.",
+    },
+    {
+      nodeId: "step_4", action: "Bloom",
+      inputs: ["ing_12", "ing_13", "ing_14", "ing_15", "combined_dal", "ing_16"],
+      outputState: "finished_dal",
+      instructions: "This is the moment of the dish. In a small heavy pan — a tadka spoon or the smallest pan you own — heat the ghee over high heat until it shimmers and a single cumin seed dropped in immediately sizzles and spins. Add all the cumin seeds and mustard seeds together and stand back: they will pop, spit, and jump within five to ten seconds. Drop in the dried red chilies (they will blister and darken in seconds), then immediately — before anything scorches — pour the entire contents of the pan over the waiting dal in one decisive move. The ghee will hiss and crackle against the dal like a small storm. Scatter the fresh cilantro over the top. Serve immediately, bringing the bowl to the table still sizzling, and fold the tadka in at the table so the drama is seen.",
+      visualCue: {
+        primaryTarget: "A small volcano of dark, fragrant ghee pooling on the surface of the dal, bloomed cumin seeds and blistered red chili floating in the amber fat. The dal beneath is unchanged; the tadka rests on top, waiting to be folded in.",
+        spectrum: [
+          { state: "Underdone", description: "The cumin seeds sputtered but didn't fully bloom — they look pale, barely changed. The mustard seeds never fully popped. The tadka smells of warm ghee but not of toasted spice.", action: "The tadka should have gone in hotter and faster. You can make a second, small tadka — reheat the pan higher and try again, or simply accept a quieter flavour in this batch." },
+          { state: "Perfect",   description: "The cumin seeds are dark mahogany and fragrant — toasted through in the instant of contact with the ghee. The mustard seeds have all popped. The chili is blistered and deep burgundy. The ghee is smoking very lightly and golden-brown.", action: "Pour over the dal immediately without hesitation. Every second of delay is flavor lost to the air." },
+          { state: "Overdone",  description: "The cumin seeds have gone black, the chili is burnt and acrid-smelling, and the ghee is smoking heavily. Bitter, acrid fumes instead of fragrant toasty smoke.", action: "Discard and start the tadka again with fresh ghee. A fresh tadka takes thirty seconds — it is always worth redoing." },
+        ],
+      },
+      feelCue: "When you pour the tadka, the hiss should sound like rain hitting hot stone — immediate, violent, and alive. If it goes in with a quiet sigh rather than a sharp crack, the dal has cooled and needs reheating before the next attempt.",
+    },
+  ],
+};
