@@ -11,6 +11,15 @@ export const COMMITS = {
   "adobo-chicken": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Filipino vinegar-soy braised chicken adobo", type: "initial" },
   ],
+  "adobo-marinade": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: ancho-guajillo-chipotle dried chili adobo marinade paste", type: "initial" },
+  ],
+  "adrak-lahsun-paste": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: North Indian 1:1 ginger-garlic paste with oil seal for pantry storage", type: "initial" },
+  ],
+  "aglio-e-olio": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Neapolitan garlic and olive oil pasta sauce emulsified with starchy water", type: "initial" },
+  ],
   "agrodolce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Sicilian agrodolce with vinegar, sugar, pine nuts, and raisins", type: "initial" },
   ],
@@ -46,6 +55,12 @@ export const COMMITS = {
   "amatriciana": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: pasta all'Amatriciana with guanciale, San Marzano and Pecorino Romano", type: "initial" },
   ],
+  "amazake": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: koji-saccharified rice drink held at 55-60 C for 8-12 hours", type: "initial" },
+  ],
+  "amba-sauce": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Iraqi-Israeli pickled green mango condiment sauce", type: "initial" },
+  ],
   "anchovy-butter": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: classical French compound butter with anchovy, lemon, and parsley", type: "initial" },
   ],
@@ -57,6 +72,9 @@ export const COMMITS = {
   ],
   "apple-pie": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: classic double-crust American apple pie", type: "initial" },
+  ],
+  "aquafaba-meringue": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: vegan meringue from concentrated chickpea brine", type: "initial" },
   ],
   "arancini": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Sicilian saffron risotto balls with ragù and peas", type: "initial" },
@@ -272,6 +290,9 @@ export const COMMITS = {
   "carbonara": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-01-15", message: "Initial recipe: Roman egg-yolk-and-guanciale carbonara, no cream", type: "initial" },
   ],
+  "cashew-cream": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: soaked and blended cashew cream, neutral plant-based dairy substitute", type: "initial" },
+  ],
   "cassoulet": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Languedocian white bean cassoulet with duck and sausage", type: "initial" },
   ],
@@ -289,6 +310,12 @@ export const COMMITS = {
   ],
   "challah": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Ashkenazi braided egg challah with double egg wash", type: "initial" },
+  ],
+  "challah-dough": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: enriched Ashkenazi egg bread with windowpane guide and braid proof cues", type: "initial" },
+  ],
+  "chantilly-cream": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: classic vanilla chantilly whipped to soft peaks", type: "initial" },
   ],
   "chapati": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: North Indian atta chapati, puffed over open flame", type: "initial" },
@@ -349,6 +376,9 @@ export const COMMITS = {
   ],
   "choron": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2025-05-27", message: "Fork: béarnaise rounded and tinted with concentrated tomato", type: "initial" },
+  ],
+  "choux-pastry": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: classical French panade-and-egg choux dough", type: "initial" },
   ],
   "churros-con-chocolate": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: crisp Spanish churros with thick bittersweet chocolate sauce", type: "initial" },
@@ -484,6 +514,9 @@ export const COMMITS = {
   "deviled-eggs": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: classic Southern deviled eggs with mustard and paprika", type: "initial" },
   ],
+  "diplomat-cream": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: crème pâtissière set with gelatin, lightened with whipped cream", type: "initial" },
+  ],
   "doenjang-jjigae": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: doenjang soybean-paste stew with tofu, zucchini, and mushrooms", type: "initial" },
   ],
@@ -617,6 +650,9 @@ export const COMMITS = {
   "gambas-al-ajillo": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Spanish garlic-chili prawns in olive oil cazuela", type: "initial" },
   ],
+  "garam-masala-blend": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: North Indian whole-spice garam masala, dry-toasted and ground", type: "initial" },
+  ],
   "gazpacho": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Andalusian chilled raw tomato soup with sherry vinegar", type: "initial" },
   ],
@@ -652,6 +688,9 @@ export const COMMITS = {
   ],
   "gravlax": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: dill-and-salt cured salmon with aquavit", type: "initial" },
+  ],
+  "gravlax-cure": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: 3:2 salt-sugar Nordic cure with dill and optional aquavit", type: "initial" },
   ],
   "greek-gigantes": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Greek gigantes plaki baked in tomato sauce", type: "initial" },
@@ -723,6 +762,9 @@ export const COMMITS = {
   "horchata": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: rice-and-cinnamon horchata, 8-hour soak with blanched almonds", type: "initial" },
   ],
+  "hot-and-sour-soup-base": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Northern Chinese hot and sour soup base with black vinegar and white pepper", type: "initial" },
+  ],
   "hot-honey": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: chili-infused raw honey with apple cider vinegar", type: "initial" },
   ],
@@ -740,6 +782,15 @@ export const COMMITS = {
   ],
   "injera": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: wild-fermented teff sourdough crepe with 3-day fermentation and absit paste", type: "initial" },
+  ],
+  "injera-batter": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: 2–3 day wild teff ferment self-steamed into a porous, sour sponge", type: "initial" },
+  ],
+  "italian-buttercream": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Italian meringue buttercream with 121 C soft-ball syrup", type: "initial" },
+  ],
+  "italian-meringue": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: cooked Italian meringue with 121C sugar syrup", type: "initial" },
   ],
   "japanese-cotton-cheesecake": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Japanese cotton cheesecake baked in water bath with Swiss meringue fold", type: "initial" },
@@ -771,6 +822,9 @@ export const COMMITS = {
   ],
   "karaage": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: double-fried soy-ginger chicken thigh karaage", type: "initial" },
+  ],
+  "kashk-sauce": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Persian kashk finishing sauce with caramelized onion and mint butter", type: "initial" },
   ],
   "katsu-curry-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: yoshoku golden Japanese curry sauce with apple and caramelized onion", type: "initial" },
@@ -935,6 +989,9 @@ export const COMMITS = {
   "maitre-dhotel-butter": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: classical maître d'hôtel compound butter with parsley, lemon, and shallot", type: "initial" },
   ],
+  "makhani-gravy": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: North Indian tomato-cream makhani gravy base with kasuri methi finish", type: "initial" },
+  ],
   "malabi": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Levantine rose water milk pudding with pomegranate syrup", type: "initial" },
   ],
@@ -982,6 +1039,9 @@ export const COMMITS = {
   "menemen": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Turkish menemen with sivri peppers, jammy tomato, and Aleppo pepper", type: "initial" },
   ],
+  "mint-chutney": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: North Indian fresh mint-cilantro chutney blended to vivid green", type: "initial" },
+  ],
   "misir-wot": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Ethiopian berbere red lentil stew with dry-caramelized onion base", type: "initial" },
   ],
@@ -1009,9 +1069,15 @@ export const COMMITS = {
   "miso-tare": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: white and red miso tare with mirin, sake, and sesame", type: "initial" },
   ],
+  "mochi-dough": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: shiratamako mochi dough via microwave or steam method", type: "initial" },
+  ],
   "mole-negro": [
     { commitId: "c_002", author: "ForkRecipe Kitchen", date: "2026-04-02", message: "Expand chile-charring guidance and add paste texture cue", type: "process" },
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Oaxacan black mole with charred mulato, ancho, and chilhuacle negro", type: "initial" },
+  ],
+  "mole-negro-base": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Oaxacan black mole from five dried chilies, chocolate, and toasted seeds", type: "initial" },
   ],
   "moqueca-baiana": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Bahian moqueca fish stew with dendê oil and coconut milk", type: "initial" },
@@ -1082,11 +1148,17 @@ export const COMMITS = {
   "new-england-clam-chowder": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: flour-free New England clam chowder thickened with potato starch", type: "initial" },
   ],
+  "nikiri-soy-glaze": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Edomae nikiri — boiled soy and mirin finished over kombu", type: "initial" },
+  ],
   "niter-kibbeh": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Ethiopian spiced clarified butter with korarima, fenugreek, and turmeric", type: "initial" },
   ],
   "nuoc-cham": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Vietnamese all-purpose fish sauce dipping sauce", type: "initial" },
+  ],
+  "oat-milk": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: barista-style oat milk with strict 30-second blend rule", type: "initial" },
   ],
   "okonomiyaki": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Osaka-style savory cabbage pancake with pork belly", type: "initial" },
@@ -1164,6 +1236,9 @@ export const COMMITS = {
   "pate-brisee": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: French shortcrust at 50% butter ratio with blind-bake guide", type: "initial" },
   ],
+  "pate-sucree": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: French sablage-method sweet shortcrust pastry", type: "initial" },
+  ],
   "pavlova": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Antipodean pavlova with marshmallow interior and berry topping", type: "initial" },
   ],
@@ -1199,6 +1274,9 @@ export const COMMITS = {
   ],
   "pilaf": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: butter pilaf with basmati, onion, and carrot", type: "initial" },
+  ],
+  "piloncillo-caramel": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: piloncillo dark caramel sauce mounted with cream, cinnamon, and vanilla", type: "initial" },
   ],
   "pineapple-upside-down-cake": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2024-08-09", message: "Initial recipe: American pineapple upside-down cake with brown sugar caramel", type: "initial" },
@@ -1255,6 +1333,9 @@ export const COMMITS = {
   "pozole-rojo-broth": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Jalisco pozole rojo broth with pork shoulder and ancho-guajillo paste", type: "initial" },
   ],
+  "praline-paste": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: amber caramel praline ground to flowing nut paste", type: "initial" },
+  ],
   "prawn-bisque": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: classic prawn bisque with shell roasting, cognac flambé, and double cream finish", type: "initial" },
   ],
@@ -1269,6 +1350,9 @@ export const COMMITS = {
   ],
   "prawn-saganaki": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Greek prawns baked in ouzo-tomato sauce under crumbled feta", type: "initial" },
+  ],
+  "preserved-lemon-paste": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: North African preserved lemon rind pounded to paste", type: "initial" },
   ],
   "preserved-lemons": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Moroccan salt-cured whole lemons with cinnamon and cloves", type: "initial" },
@@ -1290,6 +1374,9 @@ export const COMMITS = {
   ],
   "pumpernickel": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Westphalian whole-rye pumpernickel steamed 16 hours", type: "initial" },
+  ],
+  "puttanesca-sauce": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Neapolitan pasta sauce with anchovy, olives, and capers", type: "initial" },
   ],
   "quiche-lorraine": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: shortcrust quiche Lorraine with blind-baked shell and cream custard tremor test", type: "initial" },
@@ -1318,11 +1405,17 @@ export const COMMITS = {
   "red-braised-pork": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Shanghainese hong shao rou pork belly braise", type: "initial" },
   ],
+  "red-curry-paste": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Central Thai red curry paste (prik gaeng daeng)", type: "initial" },
+  ],
   "red-enchilada-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: ancho-guajillo dried chile sauce fried in lard with cumin and stock", type: "initial" },
   ],
   "rendang": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Minangkabau slow dry-cooked beef rendang", type: "initial" },
+  ],
+  "rendang-paste": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Minangkabau rendang rempah fried to kerisik stage", type: "initial" },
   ],
   "ribollita": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Florentine bread-thickened bean and cavolo nero soup", type: "initial" },
@@ -1356,6 +1449,9 @@ export const COMMITS = {
   ],
   "saffron-rice": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Persian chelow with saffron and golden tahdig crust", type: "initial" },
+  ],
+  "salsa-di-noci": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Ligurian walnut and bread sauce for pasta", type: "initial" },
   ],
   "salsa-macha": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Oaxacan árbol chile and nut oil condiment", type: "initial" },
@@ -1414,6 +1510,9 @@ export const COMMITS = {
   ],
   "satay-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Indonesian peanut satay sauce with lemongrass and tamarind", type: "initial" },
+  ],
+  "sauce-maltaise": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: hollandaise variant with blood orange juice and zest", type: "initial" },
   ],
   "sauce-robert": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2025-05-25", message: "Fork: espagnole with onion, white wine, and a mustard finish", type: "initial" },
@@ -1530,6 +1629,9 @@ export const COMMITS = {
   "souffle-au-fromage": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Gruyère and Parmesan soufflé on a roux base", type: "initial" },
   ],
+  "souffle-base": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: thick béchamel base with staged white-fold for classic soufflé rise", type: "initial" },
+  ],
   "sourdough-boule": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: 75% hydration Pacific Northwest sourdough boule", type: "initial" },
   ],
@@ -1605,6 +1707,9 @@ export const COMMITS = {
   "tacos-de-pescado": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Baja beer-battered fish tacos with chipotle crema and shredded cabbage", type: "initial" },
   ],
+  "tadka-dal-base": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: North Indian masoor dal with tomato masala and ghee tadka", type: "initial" },
+  ],
   "tagine-lamb": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Moroccan lamb tagine with preserved lemon and olives", type: "initial" },
   ],
@@ -1640,6 +1745,9 @@ export const COMMITS = {
   ],
   "tamarind-chutney": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: sweet-sour tamarind and jaggery chaat chutney", type: "initial" },
+  ],
+  "tamarind-concentrate": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Southeast Asian tamarind paste extracted from pressed block", type: "initial" },
   ],
   "tamarind-shrimp": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Kerala prawn curry in tamarind-coconut gravy with curry leaves and mustard seeds", type: "initial" },
@@ -1711,6 +1819,9 @@ export const COMMITS = {
   "thai-peanut-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Thai-style peanut satay sauce with coconut milk, lime, and palm sugar", type: "initial" },
   ],
+  "tikka-marinade": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: Punjabi tandoori yogurt marinade for chicken tikka and paneer", type: "initial" },
+  ],
   "tkemali": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Georgian sour plum sauce with dill and pennyroyal", type: "initial" },
   ],
@@ -1753,12 +1864,21 @@ export const COMMITS = {
   "tortilla-espanola": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Madrid-style egg and potato torta with olive oil confit", type: "initial" },
   ],
+  "tortillas-de-maiz": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: nixtamalized masa harina corn tortillas pressed and cooked on comal", type: "initial" },
+  ],
   "toum": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Lebanese whipped garlic oil emulsion sauce", type: "initial" },
   ],
   "tres-leches-cake": [
     { commitId: "c_002", author: "ForkRecipe Kitchen", date: "2025-08-11", message: "Add three-stage pouring technique for even absorption", type: "process" },
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-01-15", message: "Initial recipe: sponge cake soaked in three-milk mixture, whipped cream topping", type: "initial" },
+  ],
+  "tsukemono-brine": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: rice-vinegar quick-pickle brine with kombu, chili, and ginger", type: "initial" },
+  ],
+  "tsuyu-broth": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-29", message: "Initial recipe: ichiban dashi reduced with soy, mirin, and sake into mentsuyu concentrate", type: "initial" },
   ],
   "tteokbokki-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Seoul street-food anchovy-broth gochujang rice cake sauce", type: "initial" },
