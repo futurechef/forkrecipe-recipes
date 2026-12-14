@@ -98,6 +98,12 @@ export const COMMITS = {
   "baharat-spice-blend": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Levantine seven-spice baharat from whole toasted and ground spices", type: "initial" },
   ],
+  "baked-chicken-thighs-rice-lemon-dill": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: baked chicken thighs and rice with lemon and dill", type: "initial" },
+  ],
+  "baked-ziti-sausage-ricotta": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: baked ziti with sausage and ricotta", type: "initial" },
+  ],
   "baklava": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Turkish pistachio baklava with honey syrup", type: "initial" },
   ],
@@ -126,6 +132,9 @@ export const COMMITS = {
   ],
   "beef-bulgogi": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Korean soy-pear marinated thin-sliced beef grilled over high heat", type: "initial" },
+  ],
+  "beef-cabbage-soup-dill": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: beef and cabbage soup with dill", type: "initial" },
   ],
   "beef-rendang": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Minangkabau dry coconut beef rendang with kerisik finish", type: "initial" },
@@ -175,8 +184,14 @@ export const COMMITS = {
   "biryani-masala": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Hyderabadi toasted whole-spice biryani masala with stone flower and mace", type: "initial" },
   ],
+  "black-bean-rice-burrito-skillet": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: black bean and rice burrito skillet", type: "initial" },
+  ],
   "black-bean-soup": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: epazote-scented black bean soup with bloomed chipotle finish", type: "initial" },
+  ],
+  "black-bean-sweet-potato-enchiladas": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: black bean and sweet potato enchiladas", type: "initial" },
   ],
   "black-garlic-paste": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: aged black garlic blended with olive oil and salt", type: "initial" },
@@ -202,6 +217,9 @@ export const COMMITS = {
   "borscht": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Ukrainian ruby beet soup with smetana and dill", type: "initial" },
   ],
+  "braised-lamb-shanks-white-beans": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: braised lamb shanks with white beans", type: "initial" },
+  ],
   "braised-red-cabbage": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Rotkohl slow-braised with apple, clove, and sweet-sour balance", type: "initial" },
   ],
@@ -216,6 +234,9 @@ export const COMMITS = {
   ],
   "brigadeiros": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Brazilian brigadeiros with condensed milk, cocoa, and chocolate sprinkles", type: "initial" },
+  ],
+  "broccoli-cheddar-rice-bake": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: broccoli cheddar rice bake", type: "initial" },
   ],
   "brown-butter": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: beurre noisette with full sensory spectrum and arrest technique", type: "initial" },
@@ -302,8 +323,14 @@ export const COMMITS = {
   "chawanmushi": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: steamed dashi egg custard with shrimp and mitsuba", type: "initial" },
   ],
+  "cheesy-polenta-roasted-mushrooms-greens": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: cheesy polenta with roasted mushrooms and garlicky greens", type: "initial" },
+  ],
   "chermoula": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Moroccan chermoula herb marinade with preserved lemon", type: "initial" },
+  ],
+  "chicken-and-dumplings": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: chicken and dumplings", type: "initial" },
   ],
   "chicken-katsu": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: panko-crusted chicken thigh katsu with tonkatsu sauce", type: "initial" },
@@ -320,6 +347,9 @@ export const COMMITS = {
   "chicken-piccata": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: lemon-caper pan sauce piccata with mounted butter finish", type: "initial" },
   ],
+  "chicken-pot-pie-biscuit-top": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: chicken pot pie with a biscuit top", type: "initial" },
+  ],
   "chicken-schnitzel": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Viennese souffled-crust chicken schnitzel in clarified butter", type: "initial" },
   ],
@@ -328,6 +358,9 @@ export const COMMITS = {
   ],
   "chicken-shawarma-marinade": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: yogurt-based Levantine shawarma marinade with bloomed spices", type: "initial" },
+  ],
+  "chickpea-stuffed-sweet-potatoes": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: spiced chickpea stuffed sweet potatoes", type: "initial" },
   ],
   "chiles-en-nogada-filling": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: baroque Poblano picadillo with dried fruit, almonds, and fresh stone fruit", type: "initial" },
@@ -346,6 +379,9 @@ export const COMMITS = {
   ],
   "chocolate-lava-cake": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: individual dark chocolate fondant with molten center", type: "initial" },
+  ],
+  "chorizo-potato-tacos-salsa-verde": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: chorizo and potato tacos with salsa verde", type: "initial" },
   ],
   "choron": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2025-05-27", message: "Fork: béarnaise rounded and tinted with concentrated tomato", type: "initial" },
@@ -389,6 +425,9 @@ export const COMMITS = {
   "coriander-chutney": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: fresh green herb chutney with lime and green chili", type: "initial" },
   ],
+  "corn-potato-chowder": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: corn and potato chowder", type: "initial" },
+  ],
   "corn-tortilla": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Mexican masa tortilla from masa harina", type: "initial" },
   ],
@@ -400,6 +439,9 @@ export const COMMITS = {
   ],
   "crab-cakes": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Maryland jumbo lump crab cakes with Old Bay", type: "initial" },
+  ],
+  "creamy-mushroom-wild-rice-soup": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: creamy mushroom and wild rice soup", type: "initial" },
   ],
   "crema-catalana": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Catalan lemon-cinnamon custard with caramel crust", type: "initial" },
@@ -437,6 +479,9 @@ export const COMMITS = {
   ],
   "cucumber-raita": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Indian yogurt-cucumber raita with bloomed cumin", type: "initial" },
+  ],
+  "cumin-lamb-flatbreads-yogurt": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: cumin lamb flatbreads with garlicky yogurt", type: "initial" },
   ],
   "curtido": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Salvadoran lightly fermented cabbage and carrot curtido", type: "initial" },
@@ -629,6 +674,9 @@ export const COMMITS = {
   "ginger-switchel": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: colonial American apple cider vinegar ginger switchel with cold-infuse concentrate", type: "initial" },
   ],
+  "gingerbread-snack-cake": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: gingerbread snack cake", type: "initial" },
+  ],
   "gnocchi": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-01-15", message: "Initial recipe: baked-potato gnocchi, minimal-flour method", type: "initial" },
   ],
@@ -640,6 +688,9 @@ export const COMMITS = {
   ],
   "gochujang": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Korean fermented gochujang with glutinous rice and meju", type: "initial" },
+  ],
+  "gochujang-beef-rice-bowls-quick-cucumbers": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: gochujang beef rice bowls with quick cucumbers", type: "initial" },
   ],
   "gochujang-glaze": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: sweet-spicy gochujang honey soy glaze for meats and vegetables", type: "initial" },
@@ -743,6 +794,12 @@ export const COMMITS = {
   ],
   "injera": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: wild-fermented teff sourdough crepe with 3-day fermentation and absit paste", type: "initial" },
+  ],
+  "instant-pot-pork-chile-verde": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: instant pot pork chile verde", type: "initial" },
+  ],
+  "italian-wedding-soup": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: italian wedding soup", type: "initial" },
   ],
   "japanese-cotton-cheesecake": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Japanese cotton cheesecake baked in water bath with Swiss meringue fold", type: "initial" },
@@ -890,6 +947,9 @@ export const COMMITS = {
   "lemon-curd": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: British egg-yolk lemon curd with bain-marie technique and cold-butter mount", type: "initial" },
   ],
+  "lemon-dill-salmon-patties-yogurt-sauce": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: lemon-dill salmon patties with yogurt sauce", type: "initial" },
+  ],
   "lemon-herb-chicken-thighs": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: high-heat roasted chicken thighs with under-skin herb paste", type: "initial" },
   ],
@@ -1006,6 +1066,9 @@ export const COMMITS = {
   "miso-glazed-salmon": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: shiro miso-mirin-sake glazed salmon broiled to caramelized lacquer", type: "initial" },
   ],
+  "miso-noodle-soup-tofu-greens": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: miso noodle soup with tofu and greens", type: "initial" },
+  ],
   "miso-paste": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: long-aged shiro kome miso from soybeans and rice koji", type: "initial" },
   ],
@@ -1048,6 +1111,9 @@ export const COMMITS = {
   ],
   "mushroom-dashi": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: cold-infused kombu and dried shiitake vegan dashi", type: "initial" },
+  ],
+  "mushroom-lentil-shepherds-pie": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: mushroom and lentil shepherd's pie", type: "initial" },
   ],
   "mushroom-risotto": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Carnaroli risotto ai funghi with porcini stock and butter mantecatura", type: "initial" },
@@ -1094,6 +1160,9 @@ export const COMMITS = {
   "nuoc-cham": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Vietnamese all-purpose fish sauce dipping sauce", type: "initial" },
   ],
+  "oatmeal-raisin-cookies": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: chewy oatmeal raisin cookies", type: "initial" },
+  ],
   "okonomiyaki": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Osaka-style savory cabbage pancake with pork belly", type: "initial" },
   ],
@@ -1108,6 +1177,12 @@ export const COMMITS = {
   ],
   "osso-buco": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Milanese braised veal shank with white wine and gremolata", type: "initial" },
+  ],
+  "oven-braised-brisket-onions-carrots": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: oven-braised brisket with onions and carrots", type: "initial" },
+  ],
+  "overnight-cinnamon-rolls": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: overnight cinnamon rolls", type: "initial" },
   ],
   "oysters-rockefeller": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: New Orleans baked oysters with herb compound butter", type: "initial" },
@@ -1236,6 +1311,9 @@ export const COMMITS = {
   "pork-belly-confit": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: cured pork belly confited in fat at 90°C, pressed overnight, finished with shatter-crisp skin", type: "initial" },
   ],
+  "pork-cabbage-egg-roll-bowls": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: pork and cabbage egg roll bowls", type: "initial" },
+  ],
   "pork-carnitas": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Michoacán lard-braised pork shoulder, crisped in rendered fat", type: "initial" },
   ],
@@ -1296,6 +1374,9 @@ export const COMMITS = {
   ],
   "pumpernickel": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Westphalian whole-rye pumpernickel steamed 16 hours", type: "initial" },
+  ],
+  "pumpkin-spice-loaf": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: pumpkin spice loaf", type: "initial" },
   ],
   "quiche-lorraine": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: shortcrust quiche Lorraine with blind-baked shell and cream custard tremor test", type: "initial" },
@@ -1434,6 +1515,12 @@ export const COMMITS = {
   "sauerbraten": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Rhineland 3-day marinated pot roast with gingersnap gravy", type: "initial" },
   ],
+  "sausage-potato-kale-soup": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: sausage, potato and kale soup", type: "initial" },
+  ],
+  "sausage-white-bean-kale-skillet": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: sausage, white bean and kale skillet", type: "initial" },
+  ],
   "scallion-oil": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Shanghainese slow-infused scallion and ginger oil", type: "initial" },
   ],
@@ -1463,6 +1550,12 @@ export const COMMITS = {
   ],
   "shawarma-marinade": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: seven-spice yogurt shawarma marinade", type: "initial" },
+  ],
+  "sheet-pan-chicken-fajitas": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: sheet-pan chicken fajitas", type: "initial" },
+  ],
+  "sheet-pan-kielbasa-potatoes-broccolini-mustard": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: sheet-pan kielbasa with potatoes, broccolini and mustard", type: "initial" },
   ],
   "shellfish-bisque-base": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: roasted crustacean shell bisque base with cognac flambé and pinçage", type: "initial" },
@@ -1497,8 +1590,41 @@ export const COMMITS = {
   "sinigang-na-hipon": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: tamarind-soured shrimp broth with kangkong, daikon, and eggplant", type: "initial" },
   ],
+  "skillet-chicken-thighs-mushroom-thyme": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: skillet chicken thighs with mushroom-thyme pan sauce", type: "initial" },
+  ],
+  "skillet-cod-tomatoes-capers-olives": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: skillet cod with burst tomatoes, capers and olives", type: "initial" },
+  ],
+  "skillet-gnocchi-peas-pancetta-lemon": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: crispy skillet gnocchi with peas, pancetta and lemon", type: "initial" },
+  ],
+  "skillet-mushroom-spinach-lasagna": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: skillet mushroom and spinach lasagna", type: "initial" },
+  ],
+  "slow-cooker-beef-barbacoa": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker beef barbacoa", type: "initial" },
+  ],
+  "slow-cooker-beef-ragu-pappardelle": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker shredded beef ragù with pappardelle", type: "initial" },
+  ],
+  "slow-cooker-brothy-pinto-beans": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker brothy pinto beans", type: "initial" },
+  ],
+  "slow-cooker-chicken-cacciatore": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker chicken cacciatore", type: "initial" },
+  ],
   "slow-cooker-chicken-tinga": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker chicken tinga", type: "initial" },
+  ],
+  "slow-cooker-coconut-ginger-chicken-sweet-potatoes": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker coconut-ginger chicken with sweet potatoes", type: "initial" },
+  ],
+  "slow-cooker-italian-beef-sandwiches": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker italian beef sandwiches", type: "initial" },
+  ],
+  "slow-cooker-smoky-butter-beans-tomato": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker smoky butter beans in tomato", type: "initial" },
   ],
   "slow-roasted-pork-belly": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Cantonese five-spice pork belly with hoisin lacquer and crackling skin", type: "initial" },
@@ -1573,6 +1699,12 @@ export const COMMITS = {
   ],
   "spiced-lamb-shoulder": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Moroccan ras el hanout slow-roasted bone-in lamb shoulder", type: "initial" },
+  ],
+  "spinach-artichoke-white-bean-bake": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: spinach, artichoke and white bean bake", type: "initial" },
+  ],
+  "steak-bites-garlic-potatoes-skillet": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: steak bites with garlic butter potatoes", type: "initial" },
   ],
   "steamed-egg-custard": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Chinese silken steamed egg custard with soy finish", type: "initial" },
@@ -1759,6 +1891,9 @@ export const COMMITS = {
   "tonnato-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Piedmontese tonnato sauce for vitello tonnato", type: "initial" },
   ],
+  "tortellini-spinach-tomato-soup": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: tortellini, spinach and tomato soup", type: "initial" },
+  ],
   "tortilla-espanola": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Madrid-style egg and potato torta with olive oil confit", type: "initial" },
   ],
@@ -1772,8 +1907,14 @@ export const COMMITS = {
   "tteokbokki-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Seoul street-food anchovy-broth gochujang rice cake sauce", type: "initial" },
   ],
+  "tuna-lemon-caper-spaghetti": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: pantry tuna, lemon and caper spaghetti", type: "initial" },
+  ],
   "tuna-tataki": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Japanese ahi tuna tataki with ponzu and ginger", type: "initial" },
+  ],
+  "turkey-taco-rice-skillet": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: one-pan turkey taco rice skillet", type: "initial" },
   ],
   "turkish-coffee": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: traditional cezve-brewed Turkish coffee with cardamom", type: "initial" },
