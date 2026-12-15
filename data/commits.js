@@ -380,6 +380,9 @@ export const COMMITS = {
   "chicken-shawarma-marinade": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: yogurt-based Levantine shawarma marinade with bloomed spices", type: "initial" },
   ],
+  "chicken-yassa": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: chicken yassa (senegalese lemon and onion chicken)", type: "initial" },
+  ],
   "chickpea-stuffed-sweet-potatoes": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: spiced chickpea stuffed sweet potatoes", type: "initial" },
   ],
@@ -1713,6 +1716,9 @@ export const COMMITS = {
   "slow-cooker-beef-ragu-pappardelle": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker shredded beef ragù with pappardelle", type: "initial" },
   ],
+  "slow-cooker-bo-kho": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: slow-cooker bo kho (vietnamese lemongrass beef stew)", type: "initial" },
+  ],
   "slow-cooker-brothy-pinto-beans": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker brothy pinto beans", type: "initial" },
   ],
@@ -1725,8 +1731,17 @@ export const COMMITS = {
   "slow-cooker-coconut-ginger-chicken-sweet-potatoes": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker coconut-ginger chicken with sweet potatoes", type: "initial" },
   ],
+  "slow-cooker-dakbokkeumtang": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: slow-cooker dakbokkeumtang (korean spicy braised chicken and potatoes)", type: "initial" },
+  ],
   "slow-cooker-italian-beef-sandwiches": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker italian beef sandwiches", type: "initial" },
+  ],
+  "slow-cooker-massaman-beef-curry": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: slow-cooker massaman beef curry", type: "initial" },
+  ],
+  "slow-cooker-ropa-vieja": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: slow-cooker ropa vieja", type: "initial" },
   ],
   "slow-cooker-smoky-butter-beans-tomato": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker smoky butter beans in tomato", type: "initial" },
