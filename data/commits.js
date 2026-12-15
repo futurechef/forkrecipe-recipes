@@ -39,6 +39,9 @@ export const COMMITS = {
   "allemande": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2025-05-22", message: "Fork: thicken velouté with an egg-yolk-and-cream liaison", type: "initial" },
   ],
+  "almond-biscotti": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: almond biscotti (cantucci)", type: "initial" },
+  ],
   "aloo-gobi": [
     { commitId: "c_002", author: "ForkRecipe Kitchen", date: "2025-03-22", message: "Add final high-heat toss step for caramelization", type: "process" },
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: dry-spiced potato and cauliflower with turmeric and cumin", type: "initial" },
@@ -374,6 +377,9 @@ export const COMMITS = {
   "chinese-braised-eggplant": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Cantonese garlic-sauce braised eggplant with cornstarch glaze", type: "initial" },
   ],
+  "chinese-walnut-cookies": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: chinese walnut cookies (hup toh soh)", type: "initial" },
+  ],
   "chocolate-fondant": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: molten chocolate fondant with oven-timing spectrum", type: "initial" },
   ],
@@ -646,6 +652,9 @@ export const COMMITS = {
   ],
   "french-onion-soup": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: caramelized onion broth with Gruyère gratin", type: "initial" },
+  ],
+  "french-yogurt-cake": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: french yogurt cake (gâteau au yaourt)", type: "initial" },
   ],
   "fried-chicken-southern": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Southern buttermilk fried chicken with spiced dredge", type: "initial" },
@@ -1133,6 +1142,9 @@ export const COMMITS = {
   "nam-prik-pao": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Thai roasted chili jam (nam prik pao)", type: "initial" },
   ],
+  "nankhatai": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: nankhatai (indian cardamom shortbread)", type: "initial" },
+  ],
   "nashville-hot-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Nashville cayenne-lard basting sauce for hot fried chicken", type: "initial" },
   ],
@@ -1301,6 +1313,9 @@ export const COMMITS = {
   ],
   "pollo-en-adobo": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Central Mexican adobo with toasted ancho and guajillo chiles, fried paste technique", type: "initial" },
+  ],
+  "polvorones-pecan-shortbread": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: polvorones (mexican pecan shortbread cookies)", type: "initial" },
   ],
   "porchetta": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-01-15", message: "Initial recipe: Central Italian fennel-stuffed slow-roasted pork belly", type: "initial" },
