@@ -653,6 +653,9 @@ export const COMMITS = {
   "fish-and-chips": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: beer-battered cod with double-fried chips and carbonation crust technique", type: "initial" },
   ],
+  "fish-moilee": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: fish moilee (kerala coconut fish curry)", type: "initial" },
+  ],
   "flan": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Spanish flan de leche with dark caramel and condensed milk custard", type: "initial" },
   ],
@@ -767,6 +770,9 @@ export const COMMITS = {
   "gyoza": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: pan-fried then steamed pork and cabbage gyoza", type: "initial" },
   ],
+  "gyudon": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: gyudon (japanese beef and onion rice bowl)", type: "initial" },
+  ],
   "habanero-mango-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Caribbean habanero and ripe mango hot sauce", type: "initial" },
   ],
@@ -858,6 +864,9 @@ export const COMMITS = {
   ],
   "katsu-curry-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: yoshoku golden Japanese curry sauce with apple and caramelized onion", type: "initial" },
+  ],
+  "keema-matar": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: keema matar (spiced ground lamb with peas)", type: "initial" },
   ],
   "kefir": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Caucasian live-grain milk kefir with 24-hour fermentation", type: "initial" },
@@ -1210,6 +1219,9 @@ export const COMMITS = {
   ],
   "overnight-cinnamon-rolls": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: overnight cinnamon rolls", type: "initial" },
+  ],
+  "oyakodon": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: oyakodon (chicken and egg rice bowl)", type: "initial" },
   ],
   "oysters-rockefeller": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: New Orleans baked oysters with herb compound butter", type: "initial" },
@@ -1896,6 +1908,9 @@ export const COMMITS = {
   ],
   "thai-peanut-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Thai-style peanut satay sauce with coconut milk, lime, and palm sugar", type: "initial" },
+  ],
+  "three-cup-chicken": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: three-cup chicken (san bei ji)", type: "initial" },
   ],
   "tkemali": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Georgian sour plum sauce with dill and pennyroyal", type: "initial" },
