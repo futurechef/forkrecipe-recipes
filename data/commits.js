@@ -562,6 +562,9 @@ export const COMMITS = {
   "drinking-shrub-raspberry": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: cold-process raspberry and apple cider vinegar drinking shrub", type: "initial" },
   ],
+  "dubu-jorim": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: dubu jorim (korean braised tofu)", type: "initial" },
+  ],
   "duck-confit": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Gascon duck confit with overnight salt cure and 90 C fat poach", type: "initial" },
   ],
@@ -610,6 +613,9 @@ export const COMMITS = {
     { commitId: "c_003", author: "ForkRecipe Kitchen", date: "2025-05-08", message: "Add pinçage (caramelize tomato paste) for depth", type: "process" },
     { commitId: "c_002", author: "ForkRecipe Kitchen", date: "2025-03-22", message: "Lengthen simmer and add bouquet garni", type: "ingredient" },
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2025-01-28", message: "Initial recipe: brown roux espagnole", type: "initial" },
+  ],
+  "espinacas-con-garbanzos": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: espinacas con garbanzos (seville spinach and chickpeas)", type: "initial" },
   ],
   "everything-seasoning": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: sesame, poppy, dehydrated allium, and flake salt blend", type: "initial" },
@@ -1211,6 +1217,9 @@ export const COMMITS = {
   "pad-thai-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: balanced tamarind-fish sauce-palm sugar sauce for pad Thai", type: "initial" },
   ],
+  "pad-woon-sen-egg-vegetables": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: pad woon sen (thai glass noodle stir-fry) with egg and vegetables", type: "initial" },
+  ],
   "paella-valenciana": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Valencian rabbit and chicken rice with saffron infusion and socarrat crust guidance", type: "initial" },
   ],
@@ -1425,6 +1434,9 @@ export const COMMITS = {
   ],
   "red-enchilada-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: ancho-guajillo dried chile sauce fried in lard with cumin and stock", type: "initial" },
+  ],
+  "red-red-black-eyed-pea-stew": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: red red (ghanaian black-eyed pea stew with fried plantains)", type: "initial" },
   ],
   "rendang": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Minangkabau slow dry-cooked beef rendang", type: "initial" },
