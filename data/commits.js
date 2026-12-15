@@ -368,6 +368,9 @@ export const COMMITS = {
   "chickpea-stuffed-sweet-potatoes": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: spiced chickpea stuffed sweet potatoes", type: "initial" },
   ],
+  "chilaquiles-verdes-fried-eggs": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: chilaquiles verdes with fried eggs", type: "initial" },
+  ],
   "chiles-en-nogada-filling": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: baroque Poblano picadillo with dried fruit, almonds, and fresh stone fruit", type: "initial" },
   ],
@@ -573,6 +576,9 @@ export const COMMITS = {
   ],
   "eclairs": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: classic éclairs with pastry cream and chocolate glaze", type: "initial" },
+  ],
+  "egg-curry-anda-masala": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: egg curry (anda masala)", type: "initial" },
   ],
   "eggs-benedict": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: poached egg on Canadian bacon with hollandaise", type: "initial" },
@@ -1254,6 +1260,9 @@ export const COMMITS = {
   "parker-house-rolls": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: folded milk-enriched dinner rolls brushed with butter", type: "initial" },
   ],
+  "pasta-alla-norma": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: pasta alla norma", type: "initial" },
+  ],
   "pasta-e-fagioli": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Venetian pasta and borlotti bean soup with Parmesan rind", type: "initial" },
   ],
@@ -1413,6 +1422,9 @@ export const COMMITS = {
   ],
   "quinoa-tabbouleh": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: gluten-free Levantine tabbouleh with quinoa instead of bulgur", type: "initial" },
+  ],
+  "rajas-con-crema-tacos": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: rajas con crema tacos", type: "initial" },
   ],
   "ramen-tare": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: cold-infused shoyu tare with kombu-katsuobushi umami synergy", type: "initial" },
