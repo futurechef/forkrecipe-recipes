@@ -33,6 +33,9 @@ export const COMMITS = {
   "al-pastor-marinade": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: achiote-guajillo al pastor marinade with pineapple and toasted spice base", type: "initial" },
   ],
+  "albondigas-en-salsa": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: albóndigas en salsa (spanish meatballs in tomato sauce)", type: "initial" },
+  ],
   "alfajores": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Argentine alfajores de maizena with dulce de leche and coconut", type: "initial" },
   ],
@@ -70,6 +73,9 @@ export const COMMITS = {
   ],
   "arroz-con-leche": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Mexican creamy rice pudding with cinnamon and orange zest", type: "initial" },
+  ],
+  "arroz-con-pollo": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: arroz con pollo (puerto rican chicken and rice)", type: "initial" },
   ],
   "arroz-rojo": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Mexican red rice toasted in oil then simmered in blended tomato", type: "initial" },
@@ -785,6 +791,9 @@ export const COMMITS = {
   "habanero-mango-sauce": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Caribbean habanero and ripe mango hot sauce", type: "initial" },
   ],
+  "hachis-parmentier": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: hachis parmentier (french beef and potato gratin)", type: "initial" },
+  ],
   "ham-hock-broth": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Southern smoked ham hock long-simmer stock for beans and greens", type: "initial" },
   ],
@@ -955,6 +964,9 @@ export const COMMITS = {
   ],
   "laksa-paste": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Peranakan laksa rempah base paste", type: "initial" },
+  ],
+  "lamb-eggplant-maqluba": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: lamb and eggplant maqluba", type: "initial" },
   ],
   "lamb-kofta": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Levantine ground lamb and beef kofta with cumin and coriander", type: "initial" },
@@ -1643,6 +1655,9 @@ export const COMMITS = {
   ],
   "sheet-pan-kielbasa-potatoes-broccolini-mustard": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: sheet-pan kielbasa with potatoes, broccolini and mustard", type: "initial" },
+  ],
+  "sheet-pan-musakhan": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: sheet-pan musakhan (sumac chicken and onions on flatbread)", type: "initial" },
   ],
   "shellfish-bisque-base": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: roasted crustacean shell bisque base with cognac flambé and pinçage", type: "initial" },
