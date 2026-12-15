@@ -865,6 +865,9 @@ export const COMMITS = {
   "jerusalem-artichoke-soup": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: French Jerusalem artichoke velouté with truffle oil", type: "initial" },
   ],
+  "jeyuk-bokkeum": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: jeyuk bokkeum (spicy korean pork stir-fry)", type: "initial" },
+  ],
   "jollof-rice": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Nigerian party jollof with tomato-pepper base and sooty crust", type: "initial" },
   ],
@@ -1241,6 +1244,9 @@ export const COMMITS = {
   "oysters-rockefeller": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: New Orleans baked oysters with herb compound butter", type: "initial" },
   ],
+  "pad-kee-mao-shrimp": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: pad kee mao (drunken noodles) with shrimp", type: "initial" },
+  ],
   "pad-see-ew": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: wide rice noodle stir-fry with gai lan and dark soy", type: "initial" },
   ],
@@ -1271,6 +1277,9 @@ export const COMMITS = {
   "palak-paneer": [
     { commitId: "c_002", author: "ForkRecipe Kitchen", date: "2025-08-03", message: "Add ice-shock colour preservation note to blanch step", type: "process" },
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Punjabi palak paneer with blanched spinach purée", type: "initial" },
+  ],
+  "panang-chicken-curry": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: panang chicken curry", type: "initial" },
   ],
   "paneer": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: fresh Indian whole-milk cheese curdled with lemon juice and pressed", type: "initial" },
@@ -1513,8 +1522,14 @@ export const COMMITS = {
   "saag-paneer": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: blanched-spinach saag with pan-crisped paneer and cream", type: "initial" },
   ],
+  "saba-misoni": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: saba misoni (mackerel simmered in miso)", type: "initial" },
+  ],
   "saffron-rice": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Persian chelow with saffron and golden tahdig crust", type: "initial" },
+  ],
+  "salmon-en-papillote": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: salmon en papillote with leeks and lemon", type: "initial" },
   ],
   "salsa-macha": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Oaxacan árbol chile and nut oil condiment", type: "initial" },
