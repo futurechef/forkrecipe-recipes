@@ -77,6 +77,9 @@ export const COMMITS = {
   "arroz-verde": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Mexican green rice with poblano-cilantro purée", type: "initial" },
   ],
+  "ash-reshteh": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: ash reshteh (persian bean, herb and noodle soup)", type: "initial" },
+  ],
   "avgolemono": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Greek egg-lemon emulsion sauce tempered into hot broth", type: "initial" },
   ],
@@ -807,6 +810,9 @@ export const COMMITS = {
   "horchata": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: rice-and-cinnamon horchata, 8-hour soak with blanched almonds", type: "initial" },
   ],
+  "hot-and-sour-soup": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: hot and sour soup", type: "initial" },
+  ],
   "hot-honey": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: chili-infused raw honey with apple cider vinegar", type: "initial" },
   ],
@@ -1275,6 +1281,9 @@ export const COMMITS = {
   "pasta-alla-norma": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: pasta alla norma", type: "initial" },
   ],
+  "pasta-e-ceci": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: pasta e ceci (roman chickpea and pasta soup)", type: "initial" },
+  ],
   "pasta-e-fagioli": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Venetian pasta and borlotti bean soup with Parmesan rind", type: "initial" },
   ],
@@ -1712,6 +1721,9 @@ export const COMMITS = {
   ],
   "som-tam": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Isan green papaya salad pounded with bird's eye chilies and fish sauce", type: "initial" },
+  ],
+  "sopa-de-lima": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: sopa de lima (yucatecan chicken and lime soup)", type: "initial" },
   ],
   "soubise": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2025-05-21", message: "Fork: enrich béchamel with a purée of sweated onions", type: "initial" },
