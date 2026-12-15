@@ -281,6 +281,9 @@ export const COMMITS = {
   "canele": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Bordelais canele with 48-hour batter rest, beeswax moulds, and two-temperature bake", type: "initial" },
   ],
+  "canh-chua-ca": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: canh chua ca (vietnamese sweet and sour fish soup)", type: "initial" },
+  ],
   "cannoli": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Sicilian crisp fried shells with sweetened ricotta and chocolate", type: "initial" },
   ],
@@ -1730,6 +1733,9 @@ export const COMMITS = {
   "stuffed-peppers": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Mediterranean stuffed bell peppers with rice and lamb", type: "initial" },
   ],
+  "sundubu-jjigae": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: sundubu jjigae (korean soft tofu stew)", type: "initial" },
+  ],
   "swordfish-alla-ghiotta": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Sicilian swordfish alla ghiotta in olive-caper-tomato agrodolce", type: "initial" },
   ],
@@ -1875,6 +1881,9 @@ export const COMMITS = {
   ],
   "tomato-confit": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Provençal slow-roasted plum tomato confit in olive oil and thyme", type: "initial" },
+  ],
+  "tonjiru": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: tonjiru (japanese pork and root vegetable miso soup)", type: "initial" },
   ],
   "tonkatsu": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Japanese panko-breaded pork loin cutlet tonkatsu", type: "initial" },
