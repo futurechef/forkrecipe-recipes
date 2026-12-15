@@ -284,6 +284,9 @@ export const COMMITS = {
   "calamari-fritti": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Southern Italian calamari fritti in seasoned semolina and cornstarch", type: "initial" },
   ],
+  "camarones-a-la-diabla": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: camarones a la diabla", type: "initial" },
+  ],
   "canele": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Bordelais canele with 48-hour batter rest, beeswax moulds, and two-temperature bake", type: "initial" },
   ],
@@ -346,6 +349,9 @@ export const COMMITS = {
   ],
   "chicken-marsala": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Marsala reduction with cremini mushrooms and mounted butter", type: "initial" },
+  ],
+  "chicken-milanese-arugula-salad": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: chicken milanese with arugula and lemon", type: "initial" },
   ],
   "chicken-mole": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Oaxacan pollo en mole negro braised in fried mole negro paste", type: "initial" },
@@ -1217,6 +1223,9 @@ export const COMMITS = {
   "opera-cake": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Parisian opéra cake with joconde, coffee buttercream, and ganache", type: "initial" },
   ],
+  "orecchiette-sausage-broccoli-rabe": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: orecchiette with sausage and broccoli rabe", type: "initial" },
+  ],
   "osso-buco": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: Milanese braised veal shank with white wine and gremolata", type: "initial" },
   ],
@@ -1653,6 +1662,9 @@ export const COMMITS = {
   "sinigang-na-hipon": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-28", message: "Initial recipe: tamarind-soured shrimp broth with kangkong, daikon, and eggplant", type: "initial" },
   ],
+  "skillet-carne-asada-tacos": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: skillet carne asada tacos", type: "initial" },
+  ],
   "skillet-chicken-thighs-mushroom-thyme": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: skillet chicken thighs with mushroom-thyme pan sauce", type: "initial" },
   ],
@@ -1947,6 +1959,9 @@ export const COMMITS = {
   ],
   "tomato-confit": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Provençal slow-roasted plum tomato confit in olive oil and thyme", type: "initial" },
+  ],
+  "tomato-egg-stir-fry": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: tomato and egg stir-fry", type: "initial" },
   ],
   "tonjiru": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: tonjiru (japanese pork and root vegetable miso soup)", type: "initial" },
