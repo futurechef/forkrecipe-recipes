@@ -852,6 +852,9 @@ export const COMMITS = {
   "instant-pot-pork-chile-verde": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: instant pot pork chile verde", type: "initial" },
   ],
+  "instant-pot-rajma-masala": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: instant pot rajma masala", type: "initial" },
+  ],
   "italian-wedding-soup": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: italian wedding soup", type: "initial" },
   ],
@@ -1057,6 +1060,9 @@ export const COMMITS = {
   ],
   "mafe-groundnut-stew": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-01-15", message: "Initial recipe: Senegalese peanut butter and beef stew with sweet potato", type: "initial" },
+  ],
+  "maiale-al-latte": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: maiale al latte (milk-braised pork shoulder)", type: "initial" },
   ],
   "maitre-dhotel-butter": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: classical maître d'hôtel compound butter with parsley, lemon, and shallot", type: "initial" },
@@ -1725,6 +1731,9 @@ export const COMMITS = {
   "slow-cooker-chicken-cacciatore": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker chicken cacciatore", type: "initial" },
   ],
+  "slow-cooker-chicken-fesenjan": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: slow-cooker chicken fesenjan (walnut and pomegranate stew)", type: "initial" },
+  ],
   "slow-cooker-chicken-tinga": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker chicken tinga", type: "initial" },
   ],
@@ -1737,8 +1746,14 @@ export const COMMITS = {
   "slow-cooker-italian-beef-sandwiches": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-14", message: "Initial recipe: slow-cooker italian beef sandwiches", type: "initial" },
   ],
+  "slow-cooker-lu-rou-fan": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: slow-cooker lu rou fan (taiwanese braised pork rice)", type: "initial" },
+  ],
   "slow-cooker-massaman-beef-curry": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: slow-cooker massaman beef curry", type: "initial" },
+  ],
+  "slow-cooker-pork-pozole-verde": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: slow-cooker pork pozole verde", type: "initial" },
   ],
   "slow-cooker-ropa-vieja": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-15", message: "Initial recipe: slow-cooker ropa vieja", type: "initial" },
