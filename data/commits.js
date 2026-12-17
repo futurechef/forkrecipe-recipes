@@ -317,6 +317,9 @@ export const COMMITS = {
   "chicken-mole-poblano": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: Pueblan mole with four dried chiles, chocolate and pumpkin seeds", type: "initial" },
   ],
+  "chicken-paprikash-egg-noodles": [
+    { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-12-17", message: "Initial recipe: chicken paprikash with buttered egg noodles", type: "initial" },
+  ],
   "chicken-piccata": [
     { commitId: "c_001", author: "ForkRecipe Kitchen", date: "2026-06-27", message: "Initial recipe: lemon-caper pan sauce piccata with mounted butter finish", type: "initial" },
   ],
